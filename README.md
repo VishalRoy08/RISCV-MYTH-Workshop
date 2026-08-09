@@ -48,7 +48,7 @@ RISCV-MYTH-Workshop/
 - Introduction to the Application Binary Interface and register-ABI name mapping
 - Memory allocation, load/store, and add instruction semantics
 - Writing and invoking assembly function calls from C
-- Verifying a RISC-V core.
+- Verifying a RISC-V core
 
 ### Day 3 — Digital Logic Design with TL-Verilog and Makerchip
 - Combinational logic: logic gates, multiplexers, and Makerchip fundamentals
