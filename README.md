@@ -14,6 +14,14 @@ This repository documents my work through the RISC-V MYTH Workshop, organized by
 
 Each day's folder contains notes, lab exercises, and supporting screenshots/waveforms captured while completing the coursework.
 
+## Quick Navigation
+
+- [Day 1 — RISC-V ISA & GNU Toolchain](./Day1)
+- [Day 2 — ABI & Basic Verification Flow](./Day2)
+- [Day 3 — TL-Verilog & Makerchip Digital Logic](./Day3)
+- [Day 4 — Single-Cycle RISC-V CPU Micro-architecture](./Day4)
+- [Day 5 — Pipelined RISC-V CPU Micro-architecture](./Day5)
+
 ## Repository Structure
 
 ```
@@ -73,26 +81,19 @@ The workshop concludes with a fully functional, pipelined **RV32I base instructi
 | Category | Tools |
 |---|---|
 | ISA / Simulation | RISC-V GNU Toolchain, Spike |
-| Verification | Icarus Verilog (iverilog), GTKWave |
 | HDL / Design | TL-Verilog, Makerchip IDE |
 | Language | C, RISC-V Assembly |
-
-## How to Use This Repository
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/VishalRoy08/RISCV-MYTH-Workshop.git
-   ```
-2. Browse `Day1` through `Day5` in order — each folder is self-contained and builds on the previous day's concepts.
-3. RTL for the final CPU core is available in `src/`; open it directly in [Makerchip](https://makerchip.com/) to explore or simulate.
 
 ## Acknowledgements
 
 This workshop was conducted by **NASSCOM** in collaboration with **VLSI System Design (VSD)**, led by **Kunal Ghosh**. All lab exercises and reference material are based on the official MYTH curriculum.
 
+Reference: [Steve Hoover's RISC-V MYTH Workshop repository](https://github.com/stevehoover/RISC-V_MYTH_Workshop)
+
 ## Author
 
-**Vishal Roy**
+**Vishal Roy**  
+Faculty Of Technology, University of Delhi  
 [GitHub](https://github.com/VishalRoy08)
 
 ---
