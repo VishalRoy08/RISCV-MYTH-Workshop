@@ -65,7 +65,7 @@ RISCV-MYTH-Workshop/
 
 The workshop concludes with a fully functional, pipelined **RV32I base instruction CPU core**, implemented and verified in TL-Verilog on the Makerchip platform, with waveform and block-diagram evidence included in the `images/` folder.
 
-- 🔗 [Open the RV32I CPU implementation in Makerchip](https://makerchip.com/)
+- 🔗 [Open the RV32I CPU implementation in Makerchip](https://makerchip.com/v173/ide/~073fmhjE/p-0g5ho)
 - 📄 RTL source: [`src/`](./src)
 
 ## Tools & Technologies
